@@ -58,12 +58,6 @@ Then set `AI_PROVIDER=ollama` in `.env`.
 python -m pytest
 ```
 
-## Demo video
-
-Add a short screen recording here after recording the CLI run:
-
-`[Watch the demo](https://youtu.be/REPLACE_WITH_YOUR_VIDEO_ID)`
-
 ## Next steps
 
 - Add source deduplication and domain-quality scoring.
